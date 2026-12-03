@@ -13,6 +13,8 @@ permalink: /news/
 ## News
 
 ---
+* [Dec 26] Our paper "GCFI: Control-Flow Integrity on NVIDIA GPUs" is accepted in [Security'2027](https://www.usenix.org/conference/usenixsecurity27). Congratulations to Jianshu!
+
 * [Aug 25] My paper "ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory" is accepted in  [CCS'2025](https://www.sigsac.org/ccs/CCS2025/)!
 
 * [Aug 25] I received the Distinguished Reviewer Award at [USENIX VehicleSec'2025](https://www.usenix.org/conference/vehiclesec25)!

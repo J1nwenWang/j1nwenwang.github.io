@@ -27,6 +27,8 @@ permalink: /homepage/
 ## News
 
 ---
+* [Dec 26] Our paper "GCFI: Control-Flow Integrity on NVIDIA GPUs" is accepted in [Security'2027](https://www.usenix.org/conference/usenixsecurity27). Congratulations to Jianshu!
+
 * [Aug 25] My paper "ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory" is accepted in  [CCS'2025](https://www.sigsac.org/ccs/CCS2025/)!
 
 * [Aug 25] I received the Distinguished Reviewer Award at [USENIX VehicleSec'2025](https://www.usenix.org/conference/vehiclesec25)!
@@ -45,8 +47,6 @@ permalink: /homepage/
 
 * [Sep 23] My paper "Secure and Timely GPU Execution in Cyber-physical Systems" was accepted by [CCS'2023](https://www.sigsac.org/ccs/CCS2023/). 
 
-* [Feb 23] My demo "Demo: Real-time System Availability for Cyber-physical Systems using ARM TrustZone" won VehicleSec Qualcomm Best Demo Award Runner Up in [VehicleSec'2023](https://www.ndss-symposium.org/ndss2023/co-located-events/vehiclesec/).
-
 
 <!-- * [Jan 23] My paper "ARI: Attestation of Real-time Mission Execution Integrity" was accepted by [Security'2023](https://www.usenix.org/conference/usenixsecurity23).  -->
 
@@ -57,7 +57,11 @@ permalink: /homepage/
 ---
 <!-- * **[In Submission]** **<u>Jinwen Wang</u>**, Chung Hwan Kim, and Ning Zhang. Crossfire: Gpu-Cpu Cross-Computing-Unit Path-Sensitive Control Flow Integrity in Cyber-Physical Systems. Under Review, 2025.
  -->
-* [ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory](./) <br>
+* [GCFI: Control-Flow Integrity on NVIDIA GPUs](./) <br>
+**<u>Jianshu Wang</u>**, Chung Hwan Kim, Shuang Hao, Kevin Hamlen, Yanan Guo, and **<u>Jinwen Wang</u>** <br>
+36th USENIX Security Symposium (Security), 2027. 
+
+* [ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory](https://dl.acm.org/doi/pdf/10.1145/3719027.3765129) <br>
 **<u>Jinwen Wang*</u>**, Hongchao Zhang*, Chuanrui Jiang, Andrew Clark, and Ning Zhang <br>
 32th ACM Conference on Computer and Communications Security (CCS), 2025. 
 
@@ -79,10 +83,6 @@ Yujie Wang, Ao Li, **<u>Jinwen Wang</u>**, Sanjoy Baruah, and Ning Zhang <br>
 Yuhao Wu, **<u>Jinwen Wang</u>**, Yujie Wang, Shixuan Zhai, Zihan Li, Yi He, Kun Sun, Qi Li, and Ning Zhang <br>
 33rd USENIX Security Symposium (Security), 2024. 
 <!-- **[Security 24]** -->
-
-* [An Empirical Study of Performance Interference: Timing Violation Patterns and Impacts](https://cybersecurity.seas.wustl.edu/paper/rtas24_timetrap.pdf) [[code](https://github.com/WUSTL-CSPL/TimeTrap)]<br>
-Ao Li, **<u>Jinwen Wang</u>**, Sanjoy Baruah, Bruno Sinopoli, and Ning Zhang <br>
-30th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2024. 
 
 * [Secure and Timely GPU Execution in Cyber-physical Systems](https://dl.acm.org/doi/pdf/10.1145/3576915.3623197) [[code](https://j1nwenwang.github.io/)]<br>
 **<u>Jinwen Wang</u>**, Yujie Wang, and Ning Zhang <br>

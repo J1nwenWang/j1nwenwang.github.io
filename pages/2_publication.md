@@ -53,8 +53,13 @@ permalink: /publication/
 * **<u>Jinwen Wang*</u>**, Hongchao Zhang*, Ao Li, Chuanrui Jiang, Andrew Clark, and Ning Zhang, ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory. Under Review, 2025. -->
 
 
+#### 2027
+* [GCFI: Control-Flow Integrity on NVIDIA GPUs](./) <br>
+**<u>Jianshu Wang</u>**, Chung Hwan Kim, Shuang Hao, Kevin Hamlen, Yanan Guo, and **<u>Jinwen Wang</u>** <br>
+36th USENIX Security Symposium (Security), 2027. 
+
 #### 2025
-* [ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory](./) <br>
+* [ConTest: Taming the Cyber-physical Input Space in Fuzz Testing with Control Theory](https://dl.acm.org/doi/pdf/10.1145/3719027.3765129) <br>
 **<u>Jinwen Wang*</u>**, Hongchao Zhang*, Chuanrui Jiang, Andrew Clark, and Ning Zhang <br>
 32th ACM Conference on Computer and Communications Security (CCS), 2025. 
 
