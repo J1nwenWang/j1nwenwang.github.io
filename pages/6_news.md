@@ -6,10 +6,6 @@ permalink: /news/
 
 ---
 
-* content
-{:toc}
-
-
 ## News
 
 ---
