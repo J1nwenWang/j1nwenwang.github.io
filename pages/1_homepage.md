@@ -57,7 +57,7 @@ permalink: /homepage/
 ---
 <!-- * **[In Submission]** **<u>Jinwen Wang</u>**, Chung Hwan Kim, and Ning Zhang. Crossfire: Gpu-Cpu Cross-Computing-Unit Path-Sensitive Control Flow Integrity in Cyber-Physical Systems. Under Review, 2025.
  -->
-* [GCFI: Control-Flow Integrity on NVIDIA GPUs](./) (conditionally accepted on artifact evaluation) <br>
+* [GCFI: Control-Flow Integrity on NVIDIA GPUs](./) <br>
 **<u>Jianshu Wang</u>**, Chung Hwan Kim, Shuang Hao, Kevin Hamlen, Yanan Guo, and **<u>Jinwen Wang</u>** <br>
 36th USENIX Security Symposium (Security), 2027. 
 
